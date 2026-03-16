@@ -1,0 +1,38 @@
+  #theme-toggle:checked + .sun .moon {
+      display: none;
+    }
+    #theme-toggle:checked + .sun .sun-icon {
+      display: block;
+    }
+    /* ===== DARK MODE ===== */
+    body:has(#theme-toggle:checked) {
+      background: linear-gradient(120deg, #0f172a, #020617);
+     color: #e5e7eb;
+    }
+
+   /* text */
+   body:has(#theme-toggle:checked) a,
+   body:has(#theme-toggle:checked) p,
+   body:has(#theme-toggle:checked) span,
+   body:has(#theme-toggle:checked) h1,
+   body:has(#theme-toggle:checked) h2,
+   body:has(#theme-toggle:checked) h3,
+   body:has(#theme-toggle:checked) h4,
+   body:has(#theme-toggle:checked) h5 {
+    color: #e5e7eb;
+   }
+
+   /* cards / sections */
+   body:has(#theme-toggle:checked) .about-me-box,
+   body:has(#theme-toggle:checked) .section-container,
+   body:has(#theme-toggle:checked) .education-section-container,
+   body:has(#theme-toggle:checked) input,
+   body:has(#theme-toggle:checked) textarea {
+    background: rgba(30, 41, 59, 0.85);
+    border-color: rgba(148, 163, 184, 0.3);
+  }
+
+  /* header */
+   body:has(#theme-toggle:checked) .header {
+  background: rgba(2, 6, 23, 0.7);
+  }

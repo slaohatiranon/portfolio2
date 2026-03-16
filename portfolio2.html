@@ -1,0 +1,309 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ovo&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <title>portfolio</title>
+  </head>
+  <body>
+    <header class="header">
+    <!-- checkbox toggle -->
+  <input type="checkbox" id="menu-toggle">
+
+  <!-- hamburger -->
+  <label for="menu-toggle" class="hamburger-wrapper">
+    <img class="hamburger" src="https://img.icons8.com/ios-filled/50/000000/menu--v1.png" alt="menu">
+    <span class="tooltip">Main Menu</span>
+  </label>
+
+  <!-- overlay -->
+  <div class="overlay"></div>
+
+  <!-- mobile menu -->
+  <nav class="mobile-menu">
+    <a href="#about-me-section">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#contact-me-section">Contact</a>
+  </nav>
+      <div class="left-header">
+      <div class="header-name">
+        <a href="#">
+          <img src="./assets/name.png">
+        </a>
+        </div>
+        </div>
+        <div class="middle-header">
+            <a href="#" class="home">Home
+            </a>
+            <a href="#about-me-section" class="about-me">About me
+            </a>
+            <a href="#experience" class="experience">Experience
+            </a>
+            <a href="#education" class="education">Education
+            </a>    
+            <a href="#contact-me-section" class="contact-me">Contact me
+            </a>
+        </div>
+        <div class="right-header">
+          <input type="checkbox" id="theme-toggle" hidden>
+           <label for="theme-toggle" class="sun">
+            <img class="moon" src="./assets/moon_icon.png">
+             <img class="sun-icon" src="./assets/sun_icon.png">
+          </label>
+          <a href="#" class="contact-box">
+            <div class="contact-text">Contact
+            </div>
+        <div class="contact-arrow">
+            <img src="./assets/arrow-icon.png">
+        </div>
+        </a> 
+      </div>
+    </header>
+    <main>
+      <section class="intro">
+        <img class="dev-icon" src="./assets/dev.icon.png">
+        <span class="greeting">Hi! I'm Supansa Laohatiranon.
+        </span>
+        <span class="position">frontend web developer</span>
+        <div class="intro-btn">
+          <a href="#" class="contact-pill">
+            <p class="contact-pill-text">contact me
+            </p>
+            <div class="contact-pill-arrow">
+              <img src="./assets/right-arrow-white.png">
+            </div>
+          </a>
+          <a href="#" class="resume-pill">
+            <p class="resume-pill-text">my resume
+            </p>
+            <div class="resume-pill-upload"> 
+              <img src="./assets/download-icon.png">
+            </div>
+          </a>
+        </div>
+      </section>
+      <section class="about-me-section" id="about-me-section">
+        <p class="introduction">Introduction</p>
+        <span>About me</span>
+        <div class="about-me-container">
+          <!-- Left -->
+          <img class="about-me-left" src="./assets/dev.body.png">
+          <!-- Right -->
+          <div class="tech-info">
+            <!-- 3 cards -->
+            <div class="about-me-cards">
+            <div class="about-me-box">
+              <div class="about-me-icon">
+                <img src="./assets/code-icon.png" >
+              </div>
+                <h3>Language</h3>
+                <p>HTML, CSS, JavaScript, React</p>
+            </div>
+            <div class="about-me-box">
+              <div class="about-me-icon">
+                <img src="./assets/project-icon.png" >
+              </div>
+                <h3>Project</h3>
+                <p>Airbnb clone</p>
+            </div>
+            <div class="about-me-box">
+              <div class="about-me-icon">
+                <img src="./assets/edu-icon.png" >
+              </div>
+                <h3>Education</h3>
+                <p>M.Management</p>
+                <p>Full-stack bootcamp</p>
+            </div>
+            </div>
+            <!-- lower right -->
+          <div class="dev-tool">
+            <h4 class="dev-tool-text">Tools i use</h4>
+            <div class="dev-tool-item">
+              <img src="./assets/vscode.png">
+              <img src="./assets/git.png">
+            </div>
+          </div>
+        </div>
+      </div>
+      </section>
+      <section class="experience-section" id="experience">
+        <div class="section-container">
+            <h2 class="section-title">Experience</h2>
+            <div class="timeline">
+              <div class="experience-line"></div>
+              <!-- Exxonmobil-->
+            <div class="timeline-item">
+              <div class="timeline-content">
+                <div class="timeline-header">
+                  <div class="timeline-dot"></div>
+              <h4 class="company">ExxonMobil</h4>
+              <div class="timeframe-container">
+                <p class="timeframe">2008-2021 · 13 years
+                </p>
+              </div>
+              </div>            
+            <ul>
+              <li>
+                <h5 class="position-name">Wet Stock Reconciliation Supervisor</h5>
+                <span class="support">Supporting Hong Kong, Singapore, Guam, Saipan, New Caledonia, New Zealand, Thailand</span>
+                <p class="timeline-position">2021</p>
+              </li>
+              <li>
+                <h5 class="position-name">Wet Stock Reconciliation Senior</h5>
+                <span>Supporting Guam, Saipan, New Caledonia, New Zealand, Thailand</span>
+                <p class="timeline-position">2018-2021</p>
+              </li>
+              <li>
+                <h5 class="position-name">Wet Stock Reconciliation analyst</h5>
+                <span>Supporting New Zealand</span>
+                <p class="timeline-position">2016-2018</p>
+              </li>
+              <li>
+                <h5 class="position-name">Billing Analyst</h5>
+                <span>Supporting New Zealand</span>
+                <p class="timeline-position">2013-2016</p>
+              </li>
+              <li>
+                <h5 class="position-name">Dispatch Planing Specialist</h5>
+                <span>Supporting Japan</span>
+                <p class="timeline-position">2008-2013</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+              <!-- SGI-->
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div class="timeline-dot"></div>
+            <h4 class="company">Sun&nbsp;Genesis&nbsp;Industry</h4>
+            <div class="timeframe-container">
+            <p class="timeframe">2004-2008 · 4 years</p>
+            </div>
+          </div>
+            <ul>
+              <li>
+                <h5 class="position-name">Executive Secretary to Managing Director</h5>
+              </li>
+            </ul> 
+          </div>
+        </div>
+              <!-- MSAT-->
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div class="timeline-dot"></div>
+            <h4 class="company">MSAT</h4>
+             <div class="timeframe-container">
+            <p class="timeframe">2003-2004 · 1 year
+            </p>
+            </div>
+            </div>
+            <ul>
+              <li>
+                <h5 class="position-name">Japanese Interpreter</h5>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    </section>
+        <!-- Education -->
+    <section class="education-section" id="education">
+    <div class="education-section-container">
+        <h2 class="section-title">Education</h2>
+        <div class="education-timeline">
+          <div class="education-line"></div>
+              <!-- WeStride -->
+          <div class="education-item">
+            <div class="education-time">
+               <p>Graduated 2026</p>
+            </div>
+            <div class="education-dot">
+            </div>
+            <div class="education-body">
+            <h4 class="company">WeStride Institute of Technology</h4>
+            <h5>Full Stack Web Developer Bootcamp</h5>    
+          </div>
+        </div>
+              <!-- NIDA-->
+            <div class="education-item">
+            <div class="education-time">
+              <p>Graduated 2017</p>
+              </div>
+              <div class="education-dot">
+            </div>
+            <div class="education-body">
+            <h4 class="company">National Institute of Development Administration (NIDA)</h4>
+            <h5>Master of Public and Private Management</h5>
+          </div>
+        </div>
+            <!-- Naresuan-->
+            <div class="education-item">
+            <div class="education-time">
+              <p>Graduated 2003</p>
+              </div>
+              <div class="education-dot">
+            </div>
+            <div class="education-body">
+            <h4 class="company">Naresuan University</h4>
+            <h5> Bachelor of Arts (Japanese)</h5>        
+          </div>
+        </div>
+        </div>
+      </div>
+      </section>
+      <section class="contact-me-section" id="contact-me-section">
+        <p class="contact-me-title">Connect with me</p>
+        <span>Get in touch</span>
+        <p>I'd love to hear from you! If you have any questions, comments or feedback, please use the form below.
+        </p>
+        <form class="contact-form">
+        <div class="contact-grid">
+            <input type="text" placeholder="Enter your name" class="enter-name" required name="name">
+            <input type="email" placeholder="Enter your email" class="enter-email" required name="email">   
+        </div>
+        <textarea name="message" id="comments" rows="6" placeholder="Enter your message" class="comments" required></textarea>
+        <button type="submit" class="submit">Submit now
+          <img src="./assets/right-arrow-white.png">
+        </button>
+        </form>
+        <hr class="footer-line">
+        <footer class="footer">
+          <div class="footer-left">
+            <img src="./assets/mail_icon.png">
+            <a href="#contact-me-section">slaohatiranon@gmail.com</a>
+          </div>
+          <ul class="footer-right">
+            <li>
+              <a href="#">GitHub</a>
+            </li>
+            <li>
+              <a href="#">LinkedIn</a>
+            </li>
+          </ul>
+        </footer>
+           
+      
+    </section>
+    </main>
+    
+  </body>
+  </html>
+            
+              
+            
+            
+              
+            
+            
+              

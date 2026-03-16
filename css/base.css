@@ -1,0 +1,30 @@
+    
+    *{
+     box-sizing: border-box;
+     min-width: 0;
+     }
+    
+    html{
+      scroll-behavior: smooth;
+    }
+    body{
+      font-family: "Ovo", serif; 
+      background:linear-gradient(120deg,#fff7e8,#eef2ff);
+      margin: 0;
+      align-items: center;
+      padding-top: 80px;
+    }
+    .about-me-section,
+    .experience-section,
+    .education-section,
+    .contact-me-section{
+     background: transparent;
+     scroll-margin-top: 100px;
+    }
+    a{
+    cursor: pointer;
+    text-decoration: none;
+    }
+    img{
+      vertical-align: center;
+    }
